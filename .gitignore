@@ -1,0 +1,25 @@
+﻿## Visual Studio & .NET Build Artifacts
+.vs/
+bin/
+obj/
+out/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## User-Specific & Local Secrets
+appsettings.Development.json
+secrets.json
+*.publishsettings
+
+## Logs & OS Files
+*.log
+Thumbs.db
+.DS_Store

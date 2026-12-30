@@ -1,0 +1,6 @@
+@EnterpriseDataHub_HostAddress = http://localhost:5122
+
+GET {{EnterpriseDataHub_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
